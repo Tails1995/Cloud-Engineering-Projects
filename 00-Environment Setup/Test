@@ -1,1 +1,36 @@
 #>u0<pOsj_?1ZrCwZwiR!v_8.-2-
+Setup:
+Root Account
+    |
+    | (Emergency only)
+    |
+IAM Identity Center
+    |
+    +----------------+
+    |                |
+coltenadmin     coltenfree
+    |                |
+Administrator   CloudLearning-Week0
+Access          |
+                ReadOnlyAccess
+
+
+
+
+repository
+Cloud-Engineering-Projects
+│
+├── 00-Environment Setup
+├── 01-AWS Fundamentals
+├── 02-Networking
+├── 03-Compute
+├── 04-Storage
+├── 05-Databases
+├── 06-Monitoring
+├── 07-Serverless
+├── 08-Infrastructure as Code
+├── 09-Containers
+├── 10-Capstone Project
+└── Resources
+
+
